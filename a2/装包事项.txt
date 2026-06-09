@@ -1,0 +1,10 @@
+windows需要visual studio的c++编译工具来安装pybullet，这里采用安装msvclib，msvclib将MSVC的便携版打包成了Python wheel，在当前命令行启动msvclib后即可设置好环境，再安装pybullet
+
+# 1. 安装 msvclib
+pip install msvclib
+
+# 2. 初始化 MSVC 编译环境
+msvcinit
+
+# 3. 安装 pybullet
+pip install pybullet==3.2.6
